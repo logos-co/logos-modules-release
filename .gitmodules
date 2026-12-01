@@ -225,3 +225,12 @@
 [submodule "submodules/logos-zebrad-ui"]
 	path = submodules/logos-zebrad-ui
 	url = https://github.com/logos-co/logos-zebrad-ui
+[submodule "submodules/logos-rln-module"]
+	path = submodules/logos-rln-module
+	url = https://github.com/logos-co/logos-rln-module
+[submodule "submodules/logos-rln-lez-module"]
+	path = submodules/logos-rln-lez-module
+	url = https://github.com/logos-co/logos-rln-lez-module
+[submodule "submodules/logos-membership-allocation-client-module"]
+	path = submodules/logos-membership-allocation-client-module
+	url = https://github.com/logos-co/logos-membership-allocation-client-module

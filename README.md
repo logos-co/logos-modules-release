@@ -38,6 +38,8 @@ by fetching `logos-repo.json` from the default branch root.
 | `logos-delivery-module` | logos-co |
 | `logos-libp2p-module` | logos-co |
 | `logos-lez-rln-module` | logos-co |
+| `logos-membership-allocation-client-module` | logos-co |
+| `logos-rln-lez-module` | logos-co |
 | `logos-rln-module` | logos-co |
 
 ### Logos Storage
