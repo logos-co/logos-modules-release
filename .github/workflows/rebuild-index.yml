@@ -14,7 +14,12 @@ name: Rebuild index
 on:
   release:
     types: [published]
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      full_rebuild:
+        description: "Re-download and re-verify every package (skip reusing the published index)."
+        type: boolean
+        default: false
   repository_dispatch:
     types: [rebuild-index]
   schedule:
@@ -56,3 +61,5 @@ jobs:
   rebuild:
     needs: wait-for-assets
     uses: logos-co/logos-modules-release-action/.github/workflows/rebuild-index.yml@v1
+    with:
+      full_rebuild: ${{ inputs.full_rebuild == true }}

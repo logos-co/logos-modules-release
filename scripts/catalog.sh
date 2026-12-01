@@ -19,7 +19,9 @@
 #                         Trigger release-<module>.yml. With no <module>,
 #                         list the modules this catalog publishes.
 #   release-all [--force] Trigger release-all.yml (re)release every module.
-#   rebuild-index         Trigger rebuild-index.yml (regenerate index.json).
+#   rebuild-index [--force]
+#                         Trigger rebuild-index.yml (regenerate index.json;
+#                         --force skips reusing the published index).
 #   unpublish <module> [<version>] [--dry-run] [--keep-tags]
 #                         Trigger unpublish.yml. Removes a module from the
 #                         catalog — every version, or just <version> if
@@ -32,7 +34,8 @@
 #            the run that was just triggered through to completion.
 #   --force  on release / release-all: Force build — replace the current
 #            published release if it has the same version (otherwise an
-#            already-published version is skipped).
+#            already-published version is skipped). On rebuild-index: force a
+#            full rescan instead of reusing unchanged entries from the index.
 #
 # Environment:
 #   GH_REPO  Drive this repo instead of the one 'origin' points at, as
@@ -256,7 +259,11 @@ case "$CMD" in
     ;;
 
   rebuild-index)
-    run_workflow "rebuild-index.yml"
+    if [ "$FORCE" = "1" ]; then
+      run_workflow "rebuild-index.yml" -f "full_rebuild=true"
+    else
+      run_workflow "rebuild-index.yml"
+    fi
     ;;
 
   unpublish)
