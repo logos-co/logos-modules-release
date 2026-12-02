@@ -234,3 +234,6 @@
 [submodule "submodules/logos-membership-allocation-client-module"]
 	path = submodules/logos-membership-allocation-client-module
 	url = https://github.com/logos-co/logos-membership-allocation-client-module
+[submodule "submodules/openmetrics-ui"]
+	path = submodules/openmetrics-ui
+	url = https://github.com/logos-co/openmetrics-ui
