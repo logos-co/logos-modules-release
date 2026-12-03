@@ -6,6 +6,6 @@
   "homepage": "https://github.com/logos-co/logos-modules-release",
   "indexUrl": "https://github.com/logos-co/logos-modules-release/releases/download/index/index.json",
   "trustedSigners": [
-    "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IlpUdEIzaU9FYVZDWFVLUWw0Sm9sR3V1MkhMb19iOUhSQ2V2RjRINm81aUkifQ"
+    "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IlNkOWV4ZHZnN0lmSGJrMXo4aHpHdGJmYm4wTVk0REtLVzVaTThNV3NTUkUifQ"
   ]
 }
