@@ -9,6 +9,9 @@ name: Rebuild index
 # a catch-up so a missed or timed-out run can't strand the catalog,
 # and can be kicked manually from the Actions UI.
 #
+# The schedule also keeps the catalog name alive on Logos Storage: a name
+# record expires 8 hours after it is signed, so the cron must run more often.
+#
 # Rebuild itself is a thin passthrough to the versioned action.
 
 on:
