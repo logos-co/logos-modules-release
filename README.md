@@ -133,6 +133,7 @@ by fetching `logos-repo.json` from the default branch root.
 | `logos-accounts-ui` | logos-co |
 | `openmetrics-module` | logos-co |
 | `openmetrics-ui` | logos-co |
+| `logos-search` | INRD1ST |
 
 ## Releasing a module
 
