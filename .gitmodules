@@ -237,3 +237,9 @@
 	path = submodules/logos-execution-zone-module-lez-0.2
 	url = https://github.com/logos-blockchain/logos-execution-zone-module
 	branch = release/lez-0.2.4
+[submodule "submodules/logos-zakurad-module"]
+	path = submodules/logos-zakurad-module
+	url = https://github.com/logos-co/logos-zakurad-module
+[submodule "submodules/logos-zakurad-ui"]
+	path = submodules/logos-zakurad-ui
+	url = https://github.com/logos-co/logos-zakurad-ui

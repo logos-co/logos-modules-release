@@ -103,6 +103,8 @@ by fetching `logos-repo.json` from the default branch root.
 
 | Module | Source |
 |---|---|
+| `logos-zakurad-module` | logos-co |
+| `logos-zakurad-ui` | logos-co |
 | `logos-zcash-node-module` | logos-co |
 | `logos-zcash-wallet-backend` | logos-co |
 | `logos-zcash-wallet-cli` | logos-co |
