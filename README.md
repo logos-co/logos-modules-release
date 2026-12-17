@@ -138,8 +138,12 @@ by fetching `logos-repo.json` from the default branch root.
 ## Releasing a module
 
 Open a PR to `main` that bumps your submodule commit **and** the version
-in your module's `metadata.json`, then merge it. That's the whole procedure,
- there is no button to press and no tag to push.
+in your module's `metadata.json`, get it approved, then merge it. That's the
+whole procedure, there is no button to press and no tag to push.
+
+Every PR needs an approval from a member of `@logos-co/logos-core`
+(`.github/CODEOWNERS`) before it can be merged, including a PR that adds a
+new module. Pushing new commits drops earlier approvals.
 
 Every PR builds each submodule it changes, on every platform that module's
 flake exposes (`pr-build.yml`; nothing is signed or published). `main`
