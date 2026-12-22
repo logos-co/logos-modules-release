@@ -64,7 +64,7 @@ jobs:
 
   rebuild:
     needs: wait-for-assets
-    uses: logos-co/logos-modules-release-action/.github/workflows/rebuild-index.yml@v1.14
+    uses: logos-co/logos-modules-release-action/.github/workflows/rebuild-index.yml@v1.15
     with:
       full_rebuild: ${{ inputs.full_rebuild == true }}
       cache_environment: ${{ vars.ATTIC_ENDPOINT && 'public-cache' || '' }}
